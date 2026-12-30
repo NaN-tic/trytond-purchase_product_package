@@ -45,3 +45,7 @@ msgstr "Paquete predeterminado del proveedor"
 msgctxt "field:purchase.request,product_package:"
 msgid "Package"
 msgstr "Empaquetado"
+
+msgctxt "field:purchase.line,product_has_packages:"
+msgid "Product Has packages"
+msgstr "El producto tiene paquetes"
